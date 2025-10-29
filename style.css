@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Sansita+Swashed:wght@300..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #66bb6a;
+  height: 20vh;
+  color: #fff;
+  padding-left: 150px;
+  padding-top: 25px;
+}
+header h2 {
+  font-family: "Sansita Swashed", system-ui;
+  display: inline-block;
+  width: 40%;
+  padding-right: 100px;
+}
+header nav {
+  display: inline-block;
+  width: 40%;
+  text-align: end;
+}
+header nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.background {
+  background-image: url("assets/background.png");
+  height: 80vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  padding-top: 100px;
+}
+.background h1 {
+  font-family: "Sansita Swashed", system-ui;
+}
+.background p {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 50%;
+  margin-left: 230px;
+}/*# sourceMappingURL=style.css.map */
