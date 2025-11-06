@@ -8,7 +8,7 @@
   </head>
   <body>
     <header>
-      <h2>Verde Ação</h2>
+      <h1>Verde Ação</h1>
       <nav>
         <a href="#" target="_blank">Atividade</a>
         <a href="#" target="_blank">Cadastre-se</a>
@@ -17,7 +17,7 @@
 
     <main>
       <section class="background">
-        <h1>Verde Ação</h1>
+        <h2>Verde Ação</h2>
         <p>
           Ser voluntário na Verde Ação é plantar esperança e colher
           transformação. Juntos, cuidamos do planeta e inspiramos mudanças
@@ -25,6 +25,67 @@
         </p>
         <button>Quero ser voluntário</button>
       </section>
+
+      <section class="cards">
+        <article class="card">
+          <img src="./assets/girassol.png" alt="girassol" />
+          <h3>Plantio de mudas</h3>
+          <p>Cada muda plantada ajuda a restaurar o meio ambiente</p>
+          <button>Ver mais</button>
+        </article>
+        <article class="card">
+          <img src="./assets/criancas.png" alt="criancas" />
+          <h3>Educação Ambiental</h3>
+          <p>Promove oficinas e rodas de conversas</p>
+          <button>Ver mais</button>
+        </article>
+        <article class="card">
+          <img src="./assets/plantacao.png" alt="plantacao" />
+          <h3>Cuidados</h3>
+          <p>Ajude a manter areas preservadas</p>
+          <button>Ver mais</button>
+        </article>
+        <article class="card">
+          <img src="./assets/florestas.png" alt="florestas" />
+          <h3>Mapeamento</h3>
+          <p>Ajude a manter areas preservadas</p>
+          <button>Ver mais</button>
+        </article>
+        <p></p>
+      </section>
+      <section>
+        <div class="formulario">
+          <h2>Cadastre-se como voluntário</h2>
+          <p>
+            Faça parte de ações que transformam o mundo. Com pequenas atitudes, você
+            pode gerar grandes impactos na natureza e na comunidade
+          </p>
+        </div>
+          <form action="*">
+            <div>
+              <div>
+                      <label for="iNome">Nome:</label>
+                      <input type="text", name="Nome", id="iNome" placeholder="Digite seu Nome">
+                      </div>
+                  <div>
+                      <label for="iE-mail">E-mail:</label>
+                      <input type="email" name="E-mail" id="iE-mail"
+                      placeholder="example@email.com">
+                  </div>
+                  <div>
+                      <label for="iCidade">Cidade</label>
+                      <input type="text" name="Cidade" id="iCidade"
+                      placeholder="General Sampaio">
+                  </div>
+                  <div>
+                      <label for="iAtividade">Atividade</label>
+                      <input type="text" name="Atividade" id="iAtividade"
+                      placeholder="">
+                  </div>
+                 <input type="button" value="Cadastrar" class="botao-form" />
+          </form>
+      </section>
     </main>
+
   </body>
 </html>

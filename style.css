@@ -7,16 +7,15 @@
 
 header {
   background-color: #66bb6a;
-  height: 20vh;
+  height: 15vh;
   color: #fff;
-  padding-left: 150px;
-  padding-top: 25px;
+  text-align: center;
 }
-header h2 {
+header h1 {
   font-family: "Sansita Swashed", system-ui;
+  font-size: 40px;
   display: inline-block;
-  width: 40%;
-  padding-right: 100px;
+  padding-top: 20px;
 }
 header nav {
   display: inline-block;
@@ -25,25 +24,106 @@ header nav {
 }
 header nav a {
   color: #fff;
-  margin-left: 20px;
+  font-weight: bold;
+  margin-left: 90px;
   text-decoration: none;
+}
+header nav a:hover {
+  cursor: pointer;
+  color: #d2f5d2;
 }
 
 .background {
   background-image: url("assets/background.png");
-  height: 80vh;
   background-repeat: no-repeat;
-  background-position: center;
   background-size: cover;
+  background-position: center;
+  height: 80vh;
   text-align: center;
-  padding-top: 100px;
 }
-.background h1 {
+.background h2 {
+  color: #fff;
+  font-size: 60px;
   font-family: "Sansita Swashed", system-ui;
+  padding-top: 90px;
 }
 .background p {
+  color: #fff;
   margin-top: 20px;
   margin-bottom: 20px;
   width: 50%;
-  margin-left: 230px;
+  font-size: 20px;
+  margin-left: 320px;
+  font-weight: bold;
+}
+.background button {
+  background-color: #66bb6a;
+  width: 20%;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 30px;
+}
+
+.cards {
+  background-color: #F1F8E9;
+  height: 80vh;
+  text-align: center;
+  padding: 4rem;
+}
+
+.card {
+  background-color: #ffffff;
+  display: inline-block;
+  width: 20%;
+  height: 60vh;
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  margin-left: 30px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.2509803922);
+}
+.card img {
+  width: 100%;
+  border-radius: 15px 15px 0 0;
+}
+.card h3 {
+  margin: 10px;
+}
+.card p {
+  margin-bottom: 20px;
+}
+.card button {
+  background-color: #66bb6a;
+  padding: 15px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0);
+}
+.card button:hover {
+  cursor: pointer;
+  color: #d2f5d2;
+}
+
+section {
+  background-color: #d2f5d2;
+  text-align: center;
+}
+
+.formulario {
+  text-align: center;
+  height: 30vh;
+}
+.formulario h2 {
+  font-size: 3.5rem;
+  padding: 20px;
+  font-weight: bold;
+}
+.formulario p {
+  display: inline-block;
+  font-size: 15px;
+  text-align: center;
+}
+.formulario form {
+  width: 40%;
+  display: inline-block;
 }/*# sourceMappingURL=style.css.map */
